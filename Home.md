@@ -39,7 +39,3 @@ The project is only regularly tested on Windows 10. Other OS's may be supported,
 The game is intended to run on most modern computers. If you are experiencing issues, first try lowering the graphics quality settings. If the performance is still causing problems, posting an issue with details from the Unity profiler and information about your computer hardware, may help us begin to help solve an issue. This is not a main focus but ensuring the game is playable is definitely a priority.
 
 Any issues with the Unity specifically, should not be directed to us, but instead to the [unity forums](https://forum.unity3d.com/).  
-
-##
-Copyright 2017 by Campbell Crowley. All Rights Reserved.
-Contact Information: github@campbellcrowley.com.
