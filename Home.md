@@ -1,8 +1,8 @@
 # Welcome to the City Chunks wiki!
 #### Current Release Version: v0.0.4m_2
 Unity Version: 5.5.1 (?)
-#### Current WIP Version: v0.0.4bm_2
-Unity Version: 5.6.1f1
+#### Current WIP Version: v0.0.5bm_2
+Unity Version: 5.6.2f2
 
 ## Installation / Setup
 Windows x64 executable of v0.0.3m_1 available [here](https://dev.campbellcrowley.com/game/CityChunks.zip).
