@@ -1,0 +1,1 @@
+Copyright 2017 by Campbell Crowley. All Rights Reserved. Contact Information: github@campbellcrowley.com.
