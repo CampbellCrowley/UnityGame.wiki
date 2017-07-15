@@ -1,7 +1,7 @@
 # Welcome to the City Chunks wiki!
 #### Current Release Version: v0.0.5m_2
 Unity Version: 5.6.2f2
-#### Current WIP Version: v0.0.5bm_2
+#### Current WIP Version: v0.0.6bm_4
 Unity Version: 5.6.2f2
 
 ## Installation / Setup
